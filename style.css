@@ -8373,7 +8373,7 @@ section {
 .contact-right {
   padding-left: 75px;
   padding-right: 40px;
-  background-image: url(images/contacto/bg1-contact.jpg);
+  background-image: url(assets/contacto/bg1-contact.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -8447,7 +8447,7 @@ section {
 
 .principes {
   background-color: #F4F4F4;
-  background-image: url(images/inicio/b3.jpg);
+  background-image: url(assets/inicio/b3.jpg);
   background-position: 100% 100%;
   background-repeat: no-repeat;
 }
@@ -8498,7 +8498,7 @@ section {
 }
 
 .icon-bg-2 {
-  background-image: url(images/inicio/bg-iconbox2.jpg);
+  background-image: url(assets/inicio/bg-iconbox2.jpg);
 }
 
 .icon-bg-3 {
@@ -8630,7 +8630,7 @@ section {
 }
 
 .our-philosophy {
-  background-image: url(images/quienessomos/bg1-aboutus.jpg);
+  background-image: url(assets/quienes-somos/bg1-aboutus.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -8644,7 +8644,7 @@ section {
 }
 
 .about-counter {
-  background-image: url(images/quienessomos/bg2-aboutus.jpg);
+  background-image: url(assets/quienes-somos/bg2-aboutus.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -8668,7 +8668,7 @@ section {
 }
 
 .about-team {
-  background-image: url(images/bg/bg2-home1.jpg);
+  background-image: url(assets/fondos/bg2-home1.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
