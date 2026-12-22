@@ -8255,7 +8255,7 @@ section {
 }
 
 .page-header-contact {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/sistema-cristal-templado/cristal-1.jpg);
 }
 
 .pheader-service-detail1 {
@@ -8268,62 +8268,84 @@ section {
 
 /* Quiénes Somos */
 .pheader-about {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-10.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-20.jpg);
 }
 
 /* Soluciones */
 .pheader-services {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachada-2.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-22.jpg);
 }
 
 /* Proyectos */
 .pheader-portfolio {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachada-1.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-21.jpg);
 }
 
 /* Canceles de Baño */
 .pheader-canceles {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-16.JPG);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/canceles-de-bano/banio-1.jpg);
 }
 
 /* Divisiones de Oficina */
 .pheader-divisiones {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-17.JPG);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/divisiones/IMG_6196.jpg);
 }
 
 /* Domos */
 .pheader-domos {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-18.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/domos/domo-1.jpg);
 }
 
 /* Fachadas Integrales */
 .pheader-fachadas {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-22.JPG);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-22.jpg);
 }
 
 /* Pergolados */
 .pheader-pergolados {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-23.JPG);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/pergolados/IMG_20190429_123228.jpg);
 }
 
 /* Puertas Corredizas */
 .pheader-puertas-corredizas {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-16.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/puertas-abatibles/IMG_2280.jpg);
 }
 
 /* Puertas Abatibles */
 .pheader-abatibles {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/puertas-abatibles/IMG_2280.jpg);
 }
 
 /* Ventanas y Puertas */
 .pheader-ventanas {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/fachadas/fachadas-4.JPG);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/puertas-y-ventanas/puerts-y-ventanas-25.jpg);
 }
 
 /* Sistemas de Cristal Templado */
 .pheader-cristal {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(assets/sistema-cristal-templado/cristal-2.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/sistema-cristal-templado/cristal-1.jpg);
+}
+
+/* Carpintería */
+.pheader-carpinteria {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/carpinteria/18.jpeg);
+}
+
+#carpinteria .service-box img,
+.services-detail-content img.img-fluid {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+#carpinteria .service-box-content {
+  padding: 20px;
+  background: #fff;
+}
+
+#carpinteria .service-box-content h4,
+#carpinteria .service-box-content p {
+  color: #222;
 }
 
 .pheader-process {
