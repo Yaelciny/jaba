@@ -8252,83 +8252,96 @@ section {
 
 .page-header {
   background-image: url('https://via.placeholder.com/1920x500.png');
+  text-shadow: 0 1px 5px #000, 0 2px 12px #000;
+}
+
+#rev_slider_one .tp-caption {
+  text-shadow: 0 1px 5px #000, 0 2px 12px #000;
 }
 
 .page-header-contact {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/sistema-cristal-templado/cristal-1.jpg);
+  background-image: url(assets/obras/cubo-desde-abajo.webp);
 }
 
 .pheader-service-detail1 {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
 
 .pheader-team {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
 
 /* Quiénes Somos */
 .pheader-about {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-20.jpg);
+  background-image: url(assets/obras/el-palomar-fachada.webp);
 }
 
 /* Soluciones */
 .pheader-services {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-22.jpg);
+  background-image: url(assets/obras/provenza.webp);
 }
 
 /* Proyectos */
 .pheader-portfolio {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-21.jpg);
+  background-image: url(assets/obras/los-robles.webp);
 }
 
 /* Canceles de Baño */
 .pheader-canceles {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/canceles-de-bano/banio-1.jpg);
+  background-image: url(assets/obras/cancel-el-cielo-1.webp);
 }
 
 /* Divisiones de Oficina */
 .pheader-divisiones {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/divisiones/IMG_6196.jpg);
+  background-image: url(assets/obras/division-lobby-33-1.webp);
 }
 
 /* Domos */
 .pheader-domos {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/domos/domo-1.jpg);
+  background-image: url(assets/obras/domo-1.webp);
 }
 
 /* Fachadas Integrales */
 .pheader-fachadas {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/fachadas/fachadas-22.jpg);
+  background-image: url(assets/obras/casa-baeza.webp);
 }
 
 /* Pergolados */
 .pheader-pergolados {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/pergolados/IMG_20190429_123228.jpg);
+  background-image: url(assets/obras/pergolado.webp);
 }
 
 /* Puertas Corredizas */
 .pheader-puertas-corredizas {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/puertas-abatibles/IMG_2280.jpg);
+  background-image: url(assets/obras/puerta-el-cielo.webp);
 }
 
 /* Puertas Abatibles */
 .pheader-abatibles {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/puertas-abatibles/IMG_2280.jpg);
+  background-image: url(assets/puertas-abatibles/IMG_2280.JPG);
 }
 
 /* Ventanas y Puertas */
 .pheader-ventanas {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/puertas-y-ventanas/puerts-y-ventanas-25.jpg);
+  background-image: url(assets/obras/ventanal-el-cielo-1.webp);
 }
 
 /* Sistemas de Cristal Templado */
 .pheader-cristal {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/sistema-cristal-templado/cristal-1.jpg);
+  background-image: url(assets/obras/cubo-de-cristal.webp);
 }
 
 /* Carpintería */
 .pheader-carpinteria {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(assets/carpinteria/18.jpeg);
+  background-image: url(assets/carpinteria/cocina-integral.webp);
+}
+
+.project-items .projects-thumbnail img,
+#obras-destacadas img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f3f3f3;
 }
 
 #carpinteria .service-box img,
@@ -8349,23 +8362,23 @@ section {
 }
 
 .pheader-process {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
 
 .pheader-studio {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
 
 .pheader-typo {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
 
 .pheader-faq {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
 
 .pheader-portfolio-detail {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/fachadas/fachadas-12.jpg);
+  background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
 
 /* Post */
@@ -8469,7 +8482,7 @@ section {
 
 .principes {
   background-color: #F4F4F4;
-  background-image: url(assets/inicio/b3.jpg);
+  background-image: url(assets/inicio/bg-iconbox2.jpg);
   background-position: 100% 100%;
   background-repeat: no-repeat;
 }
@@ -8666,7 +8679,7 @@ section {
 }
 
 .about-counter {
-  background-image: url(assets/quienes-somos/bg2-aboutus.jpg);
+  background-image: url(assets/Domos/bg2-aboutus.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
