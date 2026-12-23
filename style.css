@@ -8333,6 +8333,29 @@ section {
   background-color: #f3f3f3;
 }
 
+.carpentry-lightbox .lg-toolbar {
+  opacity: 1;
+  transform: none;
+}
+
+.carpentry-lightbox .lg-toolbar .lg-close {
+  width: auto;
+  padding: 10px 16px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.carpentry-lightbox .lg-toolbar .lg-close:after {
+  content: " ×";
+}
+
+.carpentry-lightbox .lg-toolbar .lg-close:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+
 .pheader-process {
   background-image: url(assets/Fachadas/fachadas-12.jpg);
 }
@@ -8375,6 +8398,17 @@ section {
 
 .contact-left p {
   margin-bottom: 24px;
+}
+
+.contact-feature-image {
+  max-width: 300px;
+  margin-inline: auto;
+}
+
+.contact-feature-image img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .contact-right {

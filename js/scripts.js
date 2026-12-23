@@ -605,6 +605,31 @@
         });
     });
 
+    $('.carpentry-gallery').each(function () {
+        var gallery = $(this),
+            opener;
+
+        gallery.find('a').on('click', function () {
+            opener = this;
+        });
+
+        gallery.on('onAfterOpen.lg', function () {
+            $('.carpentry-lightbox .lg-close')
+                .text('Volver a la ficha')
+                .attr('aria-label', 'Volver a la ficha')
+                .trigger('focus');
+        }).on('onCloseAfter.lg', function () {
+            $(opener).trigger('focus');
+        }).lightGallery({
+            selector: 'a',
+            addClass: 'carpentry-lightbox',
+            download: false,
+            share: false,
+            thumbnail: false,
+            hash: false
+        });
+    });
+
     $('.single-product .item ').each(function () {
         var selector = $(this),
             imgPopup = selector.find('> a');
