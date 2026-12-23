@@ -95,6 +95,12 @@
         $(this).toggleClass("active");
     });
 
+    mmenu.on('click', 'a[href*="#"]', function () {
+        if (this.hash && this.pathname === window.location.pathname && mmenu.hasClass('mmenu-open')) {
+            mmenu_handler();
+        }
+    });
+
     /* Counter */
     $(window).on('scroll', function () {
         $('.ot-counter').each(function () {

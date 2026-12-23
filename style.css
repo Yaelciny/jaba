@@ -1906,12 +1906,14 @@ a:active {
   -ms-transition: all 0.35s ease-in-out;
 }
 
-.main-navigation ul li:hover>ul {
+.main-navigation ul li:hover>ul,
+.main-navigation ul li:focus-within>ul {
   visibility: visible;
   opacity: 1;
 }
 
-.main-navigation ul>li:hover>ul {
+.main-navigation ul>li:hover>ul,
+.main-navigation ul>li:focus-within>ul {
   -webkit-transform: translateY(10px);
   -ms-transform: translateY(10px);
   transform: translateY(10px);
@@ -1992,7 +1994,8 @@ a:active {
     backdrop-filter: blur(20px) saturate(180%);
   }
 
-  .is-stuck .main-navigation ul.menu>li:hover>ul {
+  .is-stuck .main-navigation ul.menu>li:hover>ul,
+  .is-stuck .main-navigation ul.menu>li:focus-within>ul {
     transform: translateY(0);
   }
 
@@ -4145,60 +4148,6 @@ object {
   line-height: 48px;
 }
 
-.ot-heading.is-dots {
-  padding-bottom: 30px;
-}
-
-.ot-heading.is-dots:before {
-  content: "";
-  position: absolute;
-  left: 1px;
-  bottom: 1px;
-  width: 66px;
-  height: 2px;
-  border-bottom: 2px dotted #555555;
-}
-
-.dark-scheme .ot-heading.is-dots:before {
-  border-bottom-color: #fff;
-}
-
-.theratio-align-center .ot-heading.is-dots:before {
-  left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
-  transform: translateX(-50%);
-}
-
-.theratio-align-right .ot-heading.is-dots:before {
-  left: auto;
-  right: 2px;
-}
-
-.theratio-align-left .ot-heading.is-dots:before {
-  left: 1px;
-  right: auto;
-}
-
-@media (max-width: 1024px) {
-  .theratio-tablet-align-center .ot-heading.is-dots:before {
-    left: 50%;
-    -webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-    transform: translateX(-50%);
-  }
-
-  .theratio-tablet-align-right .ot-heading.is-dots:before {
-    left: auto;
-    right: 2px;
-  }
-
-  .theratio-tablet-align-left .ot-heading.is-dots:before {
-    left: 1px;
-    right: auto;
-  }
-}
-
 @media (max-width: 767px) {
   .ot-heading>span {
     font-size: 12px;
@@ -4211,27 +4160,6 @@ object {
 
   .ot-heading {
     padding-bottom: 20px;
-  }
-
-  .ot-heading:before {
-    width: 40px;
-  }
-
-  .theratio-mobile-align-center .ot-heading.is-dots:before {
-    left: 50%;
-    -webkit-transform: translateX(-50%);
-    -ms-transform: translateX(-50%);
-    transform: translateX(-50%);
-  }
-
-  .theratio-mobile-align-right .ot-heading.is-dots:before {
-    left: auto;
-    right: 2px;
-  }
-
-  .theratio-mobile-align-left .ot-heading.is-dots:before {
-    left: 1px;
-    right: auto;
   }
 }
 
@@ -6155,7 +6083,6 @@ object {
   width: 100%;
   height: 100%;
   z-index: 1;
-  background: rgba(26, 26, 26, 0.6);
   opacity: 0;
   text-align: center;
   display: table;
@@ -6212,6 +6139,7 @@ object {
 .team-wrap h4 {
   margin-bottom: 23px;
   color: #fff;
+  text-shadow: 0 1px 3px #000, 0 2px 10px #000;
   text-transform: uppercase;
   line-height: 36px;
   letter-spacing: 0.5px;
@@ -6276,7 +6204,8 @@ object {
   visibility: visible;
 }
 
-.team-wrap:hover .team-info {
+.team-wrap:hover .team-info,
+.team-wrap:focus-within .team-info {
   opacity: 1;
 }
 
@@ -8252,15 +8181,22 @@ section {
 
 .page-header {
   background-image: url('https://via.placeholder.com/1920x500.png');
-  text-shadow: 0 1px 5px #000, 0 2px 12px #000;
+  position: relative;
+  isolation: isolate;
 }
 
-#rev_slider_one .tp-caption {
-  text-shadow: 0 1px 5px #000, 0 2px 12px #000;
+.page-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(0 0 0 / 32%);
+  pointer-events: none;
 }
 
 .page-header-contact {
-  background-image: url(assets/obras/cubo-desde-abajo.webp);
+  background-image: url(assets/Fachadas/banner-fachada-el-palomar.webp);
+  background-position: center center;
 }
 
 .pheader-service-detail1 {
@@ -8278,27 +8214,30 @@ section {
 
 /* Soluciones */
 .pheader-services {
-  background-image: url(assets/obras/provenza.webp);
+  background-image: url(assets/obras/fachada-arana-1.webp);
+  background-position: center center;
 }
 
 /* Proyectos */
 .pheader-portfolio {
-  background-image: url(assets/obras/los-robles.webp);
+  background-image: url(assets/Fachadas/fachadas-22.JPG);
+  background-position: center center;
 }
 
 /* Canceles de Baño */
 .pheader-canceles {
-  background-image: url(assets/obras/cancel-el-cielo-1.webp);
+  background-image: url(assets/obras/cancel-el-palomar-3.webp);
 }
 
 /* Divisiones de Oficina */
 .pheader-divisiones {
-  background-image: url(assets/obras/division-lobby-33-1.webp);
+  background-image: url(assets/obras/division-lobby-33-3.webp);
 }
 
 /* Domos */
 .pheader-domos {
   background-image: url(assets/obras/domo-1.webp);
+  background-position: center 63%;
 }
 
 /* Fachadas Integrales */
@@ -8308,7 +8247,8 @@ section {
 
 /* Pergolados */
 .pheader-pergolados {
-  background-image: url(assets/obras/pergolado.webp);
+  background-image: url(assets/obras/pergolado-2.webp);
+  background-position: center center;
 }
 
 /* Puertas Corredizas */
@@ -8328,7 +8268,8 @@ section {
 
 /* Sistemas de Cristal Templado */
 .pheader-cristal {
-  background-image: url(assets/obras/cubo-de-cristal.webp);
+  background-image: url(assets/obras/division-lobby-33-2.webp);
+  background-position: center center;
 }
 
 /* Carpintería */
@@ -8336,12 +8277,22 @@ section {
   background-image: url(assets/carpinteria/cocina-integral.webp);
 }
 
-.project-items .projects-thumbnail img,
+/* Confirmación de contacto: imagen propia para no repetir el header de Contacto */
+.pheader-gracias {
+  background-image: url(assets/obras/region-militar.webp);
+}
+
+.project-slider .projects-thumbnail img,
 #obras-destacadas img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: contain;
   background: #f3f3f3;
+}
+
+.project-slider.img-scale .projects-box:hover img {
+  transform: none;
 }
 
 #carpinteria .service-box img,
@@ -8359,6 +8310,27 @@ section {
 #carpinteria .service-box-content h4,
 #carpinteria .service-box-content p {
   color: #222;
+}
+
+.carpentry-products > article {
+  scroll-margin-top: 150px;
+}
+
+.carpentry-products > article img.img-fluid {
+  object-fit: contain;
+  background-color: #f3f3f3;
+}
+
+.carpentry-products > article h3 {
+  margin-top: 18px;
+}
+
+.carpentry-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background-color: #f3f3f3;
 }
 
 .pheader-process {
@@ -8674,10 +8646,6 @@ section {
   margin-bottom: 50px;
 }
 
-.our-philosophy .ot-heading:before {
-  border-color: #FFF;
-}
-
 .about-counter {
   background-image: url(assets/Domos/bg2-aboutus.jpg);
   background-position: center center;
@@ -8905,10 +8873,6 @@ section {
 
 .process-step .ot-heading h2 {
   color: #fff;
-}
-
-.process-step .ot-heading.is-dots:before {
-  border-bottom-color: #fff;
 }
 
 .ot-process .process_nav li .icon-main {
@@ -11512,10 +11476,6 @@ ol.style-default li:last-child {
 .services-detail-content .service-testi {
   padding-top: 60px;
   margin-bottom: 60px;
-}
-
-.services-detail-content .ot-heading.is-dots {
-  padding-bottom: 30px;
 }
 
 }
